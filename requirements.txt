@@ -1,0 +1,10 @@
+# Training venv (Python 3.10, GH200). vLLM runs in docker, see baseline.sh / bench.sh.
+unsloth==2026.10.7
+unsloth_zoo==2026.10.7
+transformers==5.17.0
+trl==1.14.2
+peft==0.21.2
+datasets==4.8.5
+accelerate==1.15.0
+bitsandbytes==0.50.2
+torch==2.14.1

@@ -1,0 +1,48 @@
+### Qwen3.5-0.8B (zero-shot) invalid=0 rows/s=215.6
+test       ALL       n=2700 acc=0.377 P=0.270 R=0.459 F1=0.340
+test       Data2txt  n= 900 acc=0.407 P=0.595 R=0.244 F1=0.346
+test       QA        n= 900 acc=0.402 P=0.176 R=0.644 F1=0.277
+test       Summary   n= 900 acc=0.321 P=0.241 R=0.926 F1=0.382
+
+### Qwen3.5-2B (zero-shot) invalid=0 rows/s=143.5
+test       ALL       n=2700 acc=0.508 P=0.349 R=0.472 F1=0.401
+test       Data2txt  n= 900 acc=0.490 P=0.656 R=0.435 F1=0.523
+test       QA        n= 900 acc=0.506 P=0.207 R=0.631 F1=0.312
+test       Summary   n= 900 acc=0.528 P=0.227 R=0.451 F1=0.302
+
+### gemma-4-E4B-it (zero-shot) invalid=0 rows/s=56.6
+test       ALL       n=2700 acc=0.677 P=0.571 R=0.304 F1=0.397
+test       Data2txt  n= 900 acc=0.557 P=0.941 R=0.332 F1=0.490
+test       QA        n= 900 acc=0.709 P=0.322 R=0.575 F1=0.413
+test       Summary   n= 900 acc=0.766 P=0.231 R=0.015 F1=0.028
+
+### gemma-4-12B-it (zero-shot) invalid=17 rows/s=26.8
+test       ALL       n=2700 acc=0.765 P=0.641 R=0.741 F1=0.688
+test       Data2txt  n= 900 acc=0.717 P=0.721 R=0.914 F1=0.806
+test       QA        n= 900 acc=0.800 P=0.454 R=0.619 F1=0.524
+test       Summary   n= 900 acc=0.778 P=0.514 R=0.348 F1=0.415
+
+### Qwen3.8-27B (zero-shot) invalid=0 rows/s=13.6
+test       ALL       n=2700 acc=0.824 P=0.813 R=0.646 F1=0.720
+test       Data2txt  n= 900 acc=0.800 P=0.886 R=0.791 F1=0.836
+test       QA        n= 900 acc=0.868 P=0.650 R=0.556 F1=0.599
+test       Summary   n= 900 acc=0.806 P=0.653 R=0.304 F1=0.415
+
+### clef (zero-shot) invalid=276 rows/s=13.7
+test       ALL       n=2700 acc=0.752 P=0.814 R=0.375 F1=0.514
+test       Data2txt  n= 900 acc=0.660 P=0.945 R=0.501 F1=0.655
+test       QA        n= 900 acc=0.807 P=0.430 R=0.269 F1=0.331
+test       Summary   n= 900 acc=0.789 P=0.750 R=0.103 F1=0.181
+
+### gemma4-ragtruth-sft-merged invalid=0 rows/s=76.2
+test       ALL       n=2700 acc=0.844 P=0.801 R=0.736 F1=0.767
+test       Data2txt  n= 900 acc=0.843 P=0.875 R=0.883 F1=0.879
+test       QA        n= 900 acc=0.863 P=0.608 R=0.650 F1=0.628
+test       Summary   n= 900 acc=0.826 P=0.712 R=0.387 F1=0.502
+
+### qwen38-27b-ragtruth-sft-merged invalid=0 rows/s=13.9
+test       ALL       n=2700 acc=0.884 P=0.837 R=0.829 F1=0.833
+test       Data2txt  n= 900 acc=0.880 P=0.893 R=0.924 F1=0.908
+test       QA        n= 900 acc=0.898 P=0.707 R=0.725 F1=0.716
+test       Summary   n= 900 acc=0.874 P=0.766 R=0.642 F1=0.699
+

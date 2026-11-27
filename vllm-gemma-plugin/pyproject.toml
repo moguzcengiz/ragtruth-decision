@@ -1,0 +1,11 @@
+[project]
+name = "gemma4-joint-schema"
+version = "0.1.0"
+dependencies = []
+
+[project.entry-points."vllm.general_plugins"]
+gemma4_joint_schema = "gemma4_joint_schema:register"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
